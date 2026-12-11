@@ -2,6 +2,9 @@
 
 ![Python](https://img.shields.io/badge/Python-3.14-3776AB?logo=python&logoColor=white)
 ![Status](https://img.shields.io/badge/Status-Active-2F855A)
+![Author](https://img.shields.io/badge/Author-Nisarg%20Pawar-1B365D)
+
+**Author:** Nisarg Pawar (`nisarg600@gmail.com`)
 
 A portfolio repository of production-structured data analytics and engineering projects.
 

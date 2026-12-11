@@ -1,5 +1,7 @@
 """Reusable analytics utilities for E-Commerce Shipping & Delivery Analysis."""
 
+__author__ = "Nisarg Pawar"
+
 from .shipping_analytics import (
     clean_shipping_data,
     compute_core_kpis,

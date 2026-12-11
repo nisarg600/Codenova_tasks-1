@@ -1,11 +1,14 @@
 # E-Commerce Shipping & Delivery Analysis
 
+![Author](https://img.shields.io/badge/Author-Nisarg%20Pawar-1B365D)
 ![Python](https://img.shields.io/badge/Python-3.14-3776AB?logo=python&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-3.1-150458?logo=pandas&logoColor=white)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-3.11-11557C)
 ![Seaborn](https://img.shields.io/badge/Seaborn-0.13-4C72B0)
 ![Jupyter](https://img.shields.io/badge/Jupyter-Notebook-F37626?logo=jupyter&logoColor=white)
 ![OpenPyXL](https://img.shields.io/badge/OpenPyXL-Excel%20Report-217346)
+
+**Author:** Nisarg Pawar | **GitHub:** [@nisarg600](https://github.com/nisarg600) | **Email:** nisarg600@gmail.com
 
 ## 1. Project Overview
 This project analyzes e-commerce shipping and delivery operations across **5,224 raw order records** (**5,070 completed deliveries** after deduplication and status filtering, spanning **January 2024 – December 2025**) to quantify delivery speed, SLA compliance, operational bottlenecks, and actionable logistics improvements.
@@ -155,3 +158,9 @@ python -m src.generate_report
 cd Notebook
 jupyter notebook Ecommerce_Shipping_Analysis.ipynb
 ```
+
+---
+
+## Author & License
+- **Nisarg Pawar** — Data Analytics & Engineering ([GitHub @nisarg600](https://github.com/nisarg600))
+- Licensed under the [MIT License](../LICENSE).
